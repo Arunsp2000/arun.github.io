@@ -28,7 +28,8 @@ body {
     font-family: var(--font-body);
     line-height: 1.6;
     overflow-x: hidden;
-    cursor: none; /* Custom cursor */
+    cursor: none;
+    /* Custom cursor */
 }
 
 /* Custom Cursor */
@@ -60,12 +61,17 @@ body:hover .cursor-outline {
     border-color: var(--accent-color);
 }
 
-a, button {
-    cursor: none; /* Ensure custom cursor is visible */
+a,
+button {
+    cursor: none;
+    /* Ensure custom cursor is visible */
 }
 
 /* Typography */
-h1, h2, h3, h4 {
+h1,
+h2,
+h3,
+h4 {
     font-family: var(--font-heading);
     font-weight: 700;
 }
@@ -268,9 +274,17 @@ h1, h2, h3, h4 {
 }
 
 @keyframes float {
-    0% { transform: translate(0, 0); }
-    50% { transform: translate(30px, -30px); }
-    100% { transform: translate(0, 0); }
+    0% {
+        transform: translate(0, 0);
+    }
+
+    50% {
+        transform: translate(30px, -30px);
+    }
+
+    100% {
+        transform: translate(0, 0);
+    }
 }
 
 /* Sections */
@@ -294,6 +308,10 @@ h1, h2, h3, h4 {
 }
 
 /* Experience */
+.experience-section {
+    padding-top: 3rem;
+}
+
 .timeline {
     position: relative;
     padding-left: 2rem;
@@ -482,20 +500,20 @@ h1, h2, h3, h4 {
     .hero-title {
         font-size: 2.5rem;
     }
-    
+
     .hero-subtitle {
         font-size: 1.2rem;
     }
-    
+
     .nav-links {
         display: none;
     }
-    
+
     .timeline {
         border-left: none;
         padding-left: 0;
     }
-    
+
     .timeline-item::before {
         display: none;
     }
